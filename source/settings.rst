@@ -316,7 +316,7 @@ This page contains general settings for Git Extensions.
   .. setting:: Reserved lane for branches
     :id: sort-reserved-lanes-branches
 
-    This regex defines branch names (and references in general) that get reserved lanes in the revision graph, to help finding them visually.
+    This regex defines branch names that get reserved lanes in the revision graph, to help finding them visually.
     Multiple groups can be defined, separated by ';' to reserve following lanes. 
 	The value ``main[^/]*|master[^/]*`` reserves the first lane for a branch whose name starts with ``main`` or ``master``,	whenever one exists in the repo.
 	The value ``main[^/]*|master[^/]*;dev[^/]*`` additionally reserves the next lane for a branch called ``dev``/``develop``/``development``, when it exists.
